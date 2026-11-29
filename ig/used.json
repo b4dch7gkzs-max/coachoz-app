@@ -160,6 +160,41 @@
    "date": "2026-11-30",
    "type": "drill",
    "name": "Sürekli 2'ye 1"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "savunma",
+   "name": "2-3 alan savunması"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "drill",
+   "name": "Ortadan dön, V kat, potaya kat"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "yazi",
+   "name": "Anlatmak yerine oyunu değiştir"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "drill",
+   "name": "Köşeden köşeye geçiş şutu"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "set",
+   "name": "Fermuar katı"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "yazi",
+   "name": "Maç günü konuşması: üç şey, fazlası değil"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "drill",
+   "name": "Şutöre yaklaşma adımları"
   }
  ]
 }
