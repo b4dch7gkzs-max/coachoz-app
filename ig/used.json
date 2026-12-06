@@ -195,6 +195,41 @@
    "date": "2026-12-07",
    "type": "drill",
    "name": "Şutöre yaklaşma adımları"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "savunma",
+   "name": "1-3-1 alan savunması"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "drill",
+   "name": "Mikan serisi"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "yazi",
+   "name": "İyi geri bildirimin üç sorusu"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "drill",
+   "name": "Çıkış pası üçlüsü"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "set",
+   "name": "5 dışarıda: uzağa perde"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "yazi",
+   "name": "Küçük alan oyunları: az oyuncu, çok temas"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "drill",
+   "name": "Tilkiler ve tavşanlar"
   }
  ]
 }
