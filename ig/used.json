@@ -230,6 +230,41 @@
    "date": "2026-12-14",
    "type": "drill",
    "name": "Tilkiler ve tavşanlar"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "savunma",
+   "name": "Koş ve sıçra"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "drill",
+   "name": "11 Adam"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "yazi",
+   "name": "Savunmayı sevdirmek"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "drill",
+   "name": "Yakala, dur, şut"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "set",
+   "name": "Dip çizgi: kutu, çapraz perde"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "yazi",
+   "name": "Çok tekrar mı, doğru tekrar mı?"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "drill",
+   "name": "Kutula ve kazan: 3'e 3"
   }
  ]
 }
