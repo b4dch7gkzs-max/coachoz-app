@@ -265,6 +265,41 @@
    "date": "2026-12-21",
    "type": "drill",
    "name": "Kutula ve kazan: 3'e 3"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "savunma",
+   "name": "3-2 alan savunması"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "drill",
+   "name": "Tam saha turnike serisi"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "yazi",
+   "name": "Şut tekniği: önce form, sonra mesafe"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "drill",
+   "name": "Hareketten yakala ve şut"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "set",
+   "name": "Sürerek örgü"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "yazi",
+   "name": "Kaptan seçmek: en iyi oyuncu mu, en iyi lider mi?"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "drill",
+   "name": "Kovala ve önüne geç"
   }
  ]
 }
