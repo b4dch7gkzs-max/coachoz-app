@@ -1,0 +1,42 @@
+{
+ "id": "ny27",
+ "from": "2026-12-23T00:00:00",
+ "to": "2027-01-07T23:59:59",
+ "code": "NEWYEAR2027",
+ "tr": {
+  "t": "Yeni yıl kampanyası",
+  "d": "Pro Aylık ilk 3 ay %60 indirimli. 7 gün ücretsiz deneme de cabası.",
+  "b": "Kodu kullan"
+ },
+ "en": {
+  "t": "New Year offer",
+  "d": "Pro Monthly 60% off for your first 3 months, on top of the 7-day free trial.",
+  "b": "Redeem code"
+ },
+ "notif": [
+  {
+   "id": 9101,
+   "at": "2026-12-27T19:00:00",
+   "tr": [
+    "Yeni yıl kampanyası başladı",
+    "Pro Aylık ilk 3 ay %60 indirimli. Kod: NEWYEAR2027"
+   ],
+   "en": [
+    "New Year offer is live",
+    "Pro Monthly 60% off for 3 months. Code: NEWYEAR2027"
+   ]
+  },
+  {
+   "id": 9102,
+   "at": "2027-01-06T19:00:00",
+   "tr": [
+    "Kampanyanın son 2 günü",
+    "Pro Aylık ilk 3 ay %60 indirim 7 Ocak'ta bitiyor. Kod: NEWYEAR2027"
+   ],
+   "en": [
+    "Last 2 days",
+    "Pro Monthly 60% off ends on January 7. Code: NEWYEAR2027"
+   ]
+  }
+ ]
+}
